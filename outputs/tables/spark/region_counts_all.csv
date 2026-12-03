@@ -1,0 +1,610 @@
+region_raw,region,region_group,events,m6plus,m7plus,share_of_clean_pct
+Indonesia,Indonesia,Indonesia,44369,421,48,11.889
+Japan,Japan,Japan,32778,333,29,8.7831
+Papua New Guinea,Papua New Guinea,Papua New Guinea,19542,290,24,5.2364
+Philippines,Philippines,Philippines,16672,158,18,4.4674
+Chile,Chile,Chile,15981,177,12,4.2822
+Russia,Russia,Russia,14616,154,14,3.9165
+Tonga,Tonga,Tonga,12786,151,8,3.4261
+Alaska,Alaska,Alaska,10803,137,10,2.8947
+Mexico,Mexico,Mexico,10798,88,10,2.8934
+Fiji,Fiji,Fiji,10364,99,8,2.7771
+Vanuatu,Vanuatu,Vanuatu,9845,203,25,2.638
+New Zealand,New Zealand,New Zealand,8881,89,14,2.3797
+South Sandwich Islands,South Sandwich Islands,South Sandwich Islands,7465,74,6,2.0003
+south of the Fiji Islands,Fiji,Fiji,7255,56,3,1.944
+Solomon Islands,Solomon Islands,Solomon Islands,7133,127,11,1.9113
+China,China,Other regions,5912,39,7,1.5842
+Peru,Peru,Other regions,5710,64,15,1.53
+Greece,Greece,Other regions,5327,32,1,1.4274
+Argentina,Argentina,Other regions,5088,49,3,1.3634
+India,India,Other regions,5084,39,4,1.3623
+Kermadec Islands,Kermadec Islands,Kermadec Islands,5015,49,5,1.3438
+Iran,Iran,Other regions,4210,27,1,1.1281
+Afghanistan,Afghanistan,Other regions,4153,33,2,1.1128
+Timor Leste,Timor Leste,Other regions,4100,30,2,1.0986
+Northern Mariana Islands,Northern Mariana Islands,Other regions,3849,23,2,1.0314
+south of the Kermadec Islands,Kermadec Islands,Kermadec Islands,3498,22,1,0.9373
+Taiwan,Taiwan,Other regions,3071,40,3,0.8229
+Guam,Guam,Other regions,3015,10,2,0.8079
+Turkey,Turkey,Other regions,2578,20,1,0.6908
+New Caledonia,New Caledonia,Other regions,2459,49,6,0.6589
+Guatemala,Guatemala,Other regions,2300,19,1,0.6163
+Kuril Islands,Kuril Islands,Other regions,2247,14,0,0.6021
+Colombia,Colombia,Other regions,2153,18,3,0.5769
+northern Mid-Atlantic Ridge,Mid-Atlantic Ridge,Other regions,1998,18,1,0.5354
+Mid-Indian Ridge,Mid-Indian Ridge,Other regions,1991,13,0,0.5335
+El Salvador,El Salvador,Other regions,1902,16,3,0.5097
+Tajikistan,Tajikistan,Other regions,1856,7,1,0.4973
+southeast of the Loyalty Islands,Loyalty Islands,Other regions,1772,25,5,0.4748
+Nicaragua,Nicaragua,Other regions,1767,14,1,0.4735
+Banda Sea,Banda Sea,Other regions,1717,16,4,0.4601
+Mariana Islands,Mariana Islands,Other regions,1671,12,0,0.4478
+Pakistan,Pakistan,Other regions,1508,10,3,0.4041
+Reykjanes Ridge,Reykjanes Ridge,Other regions,1483,2,0,0.3974
+southern Mid-Atlantic Ridge,Mid-Atlantic Ridge,Other regions,1462,10,1,0.3918
+central Mid-Atlantic Ridge,Mid-Atlantic Ridge,Other regions,1312,28,0,0.3516
+Ecuador,Ecuador,Other regions,1277,23,3,0.3422
+Canada,Canada,Other regions,1273,29,1,0.3411
+Myanmar,Myanmar,Other regions,1167,8,0,0.3127
+Pacific-Antarctic Ridge,Pacific-Antarctic Ridge,Other regions,1155,29,0,0.3095
+east of the Kuril Islands,Kuril Islands,Other regions,1132,13,1,0.3033
+Iceland,Iceland,Other regions,1118,4,0,0.2996
+Carlsberg Ridge,Carlsberg Ridge,Other regions,1068,3,1,0.2862
+Panama,Panama,Other regions,1054,40,1,0.2824
+southern East Pacific Rise,East Pacific Rise,Other regions,1012,36,1,0.2712
+Southwest Indian Ridge,Southwest Indian Ridge,Other regions,1000,5,0,0.268
+Bolivia,Bolivia,Other regions,982,11,0,0.2631
+Wallis and Futuna,Wallis and Futuna,Other regions,965,16,0,0.2586
+Costa Rica,Costa Rica,Other regions,955,12,1,0.2559
+western Indian-Antarctic Ridge,western Indian-Antarctic Ridge,Other regions,893,12,0,0.2393
+Micronesia,Micronesia,Other regions,794,14,0,0.2128
+Italy,Italy,Other regions,785,8,0,0.2103
+Nepal,Nepal,Other regions,776,10,2,0.2079
+Kyrgyzstan,Kyrgyzstan,Other regions,734,3,0,0.1967
+southeast Indian Ridge,southeast Indian Ridge,Other regions,695,12,1,0.1862
+West Chile Rise,West Chile Rise,Other regions,694,9,0,0.186
+CA,CA,Other regions,660,3,0,0.1769
+central East Pacific Rise,central East Pacific Rise,Other regions,659,9,0,0.1766
+Ethiopia,Ethiopia,Other regions,631,0,0,0.1691
+Dominican Republic,Dominican Republic,Other regions,626,1,0,0.1677
+Venezuela,Venezuela,Other regions,617,9,3,0.1653
+Balleny Islands,Balleny Islands,Other regions,611,11,0,0.1637
+off the west coast of northern Sumatra,off the west coast of northern Sumatra,Other regions,611,6,1,0.1637
+Scotia Sea,Scotia Sea,Other regions,586,9,3,0.157
+Svalbard and Jan Mayen,Svalbard and Jan Mayen,Other regions,575,8,0,0.1541
+west of Macquarie Island,west of Macquarie Island,Other regions,565,23,0,0.1514
+Portugal,Portugal,Other regions,534,3,0,0.1431
+southeast of Easter Island,southeast of Easter Island,Other regions,515,4,0,0.138
+north of Ascension Island,north of Ascension Island,Other regions,495,9,1,0.1326
+south of Africa,south of Africa,Other regions,482,5,0,0.1292
+off the coast of Oregon,off the coast of Oregon,Other regions,475,3,0,0.1273
+south of Tonga,south of Tonga,Other regions,475,3,0,0.1273
+Easter Island,Easter Island,Other regions,474,8,0,0.127
+western Xizang,western Xizang,Other regions,460,4,0,0.1233
+Tanzania,Tanzania,Other regions,454,2,0,0.1217
+Yemen,Yemen,Other regions,420,6,0,0.1125
+California,California,Other regions,407,6,1,0.1091
+Prince Edward Islands,Prince Edward Islands,Other regions,382,18,0,0.1024
+Somalia,Somalia,Other regions,370,0,0,0.0991
+South Indian Ocean,South Indian Ocean,Other regions,368,5,1,0.0986
+Chagos Archipelago,Chagos Archipelago,Other regions,360,1,0,0.0965
+Puerto Rico,Puerto Rico,Other regions,356,3,0,0.0954
+east of the North Island of New Zealand,east of the North Island of New Zealand,Other regions,344,1,0,0.0922
+north of Svalbard,north of Svalbard,Other regions,335,1,0,0.0898
+U.S. Virgin Islands,U.S. Virgin Islands,Other regions,333,2,0,0.0892
+Australia,Australia,Other regions,331,2,0,0.0887
+Algeria,Algeria,Other regions,320,2,0,0.0857
+South Shetland Islands,South Shetland Islands,Other regions,319,4,0,0.0855
+Oregon,Oregon,Other regions,317,6,0,0.0849
+southwest of Africa,southwest of Africa,Other regions,314,2,0,0.0841
+Owen Fracture Zone,Owen Fracture Zone,Other regions,312,1,0,0.0836
+Albania,Albania,Other regions,312,1,0,0.0836
+Macquarie Island,Macquarie Island,Other regions,305,12,2,0.0817
+Honduras,Honduras,Other regions,304,4,2,0.0815
+Morocco,Morocco,Other regions,294,3,0,0.0788
+South Georgia Island,South Georgia Island,Other regions,280,3,1,0.075
+Djibouti,Djibouti,Other regions,273,0,0,0.0732
+northern East Pacific Rise,northern East Pacific Rise,Other regions,269,2,0,0.0721
+Greenland Sea,Greenland Sea,Other regions,267,0,0,0.0715
+Indian Ocean Triple Junction,Indian Ocean Triple Junction,Other regions,266,0,0,0.0713
+North Indian Ocean,North Indian Ocean,Other regions,250,2,0,0.067
+south of Panama,south of Panama,Other regions,248,1,0,0.0665
+Haiti,Haiti,Other regions,242,3,2,0.0648
+Mayotte,Mayotte,Other regions,240,0,0,0.0643
+South Africa,South Africa,Other regions,233,0,0,0.0624
+off the coast of Central America,off the coast of Central America,Other regions,233,1,0,0.0624
+Mongolia,Mongolia,Other regions,231,1,0,0.0619
+off the east coast of the North Island of New Zealand,off the east coast of the North Island of New Zealand,Other regions,228,0,0,0.0611
+Revilla Gigedo Islands,Revilla Gigedo Islands,Other regions,227,1,0,0.0608
+Azerbaijan,Azerbaijan,Other regions,226,2,0,0.0606
+Ascension Island,Ascension Island,Other regions,224,1,0,0.06
+MX,MX,Other regions,223,0,0,0.0598
+Romania,Romania,Other regions,222,0,0,0.0595
+Hawaii,Hawaii,Other regions,221,4,0,0.0592
+Iraq,Iraq,Other regions,217,1,1,0.0581
+Guadeloupe,Guadeloupe,Other regions,211,3,0,0.0565
+Democratic Republic of the Congo,Democratic Republic of the Congo,Other regions,209,2,0,0.056
+Saint Helena,Saint Helena,Other regions,208,2,0,0.0557
+Kazakhstan,Kazakhstan,Other regions,203,2,0,0.0544
+north of Severnaya Zemlya,north of Severnaya Zemlya,Other regions,200,1,0,0.0536
+Turkmenistan,Turkmenistan,Other regions,192,1,1,0.0514
+Poland,Poland,Other regions,189,0,0,0.0506
+Bouvet Island,Bouvet Island,Other regions,187,7,0,0.0501
+Nevada,Nevada,Other regions,182,0,0,0.0488
+east of the South Sandwich Islands,east of the South Sandwich Islands,Other regions,182,12,1,0.0488
+Burma (Myanmar),Burma (Myanmar),Other regions,176,1,0,0.0472
+Mauritius - Reunion,Mauritius - Reunion,Other regions,168,8,0,0.045
+Molucca Sea,Molucca Sea,Other regions,165,2,0,0.0442
+Antigua and Barbuda,Antigua and Barbuda,Other regions,162,3,0,0.0434
+Mauritius,Mauritius,Other regions,152,3,0,0.0407
+Federated States of Micronesia,Federated States of Micronesia,Other regions,144,3,0,0.0386
+Uzbekistan,Uzbekistan,Other regions,139,0,0,0.0372
+Anguilla,Anguilla,Other regions,139,0,0,0.0372
+Galapagos Triple Junction,Galapagos Triple Junction,Other regions,139,1,0,0.0372
+Norwegian Sea,Norwegian Sea,Other regions,137,2,0,0.0367
+Zimbabwe,Zimbabwe,Other regions,136,1,1,0.0364
+Cayman Islands,Cayman Islands,Other regions,132,4,1,0.0354
+Spain,Spain,Other regions,131,1,0,0.0351
+Azores Islands,Azores Islands,Other regions,131,0,0,0.0351
+Drake Passage,Drake Passage,Other regions,129,6,1,0.0346
+Cyprus,Cyprus,Other regions,129,1,0,0.0346
+Samoa,Samoa,Other regions,126,2,0,0.0338
+Saudi Arabia,Saudi Arabia,Other regions,126,0,0,0.0338
+Croatia,Croatia,Other regions,126,1,0,0.0338
+northwest of the Kuril Islands,northwest of the Kuril Islands,Other regions,120,0,0,0.0322
+North Atlantic Ocean,North Atlantic Ocean,Other regions,119,3,0,0.0319
+Brazil,Brazil,Other regions,116,10,1,0.0311
+Cuba,Cuba,Other regions,110,2,0,0.0295
+Sea of Okhotsk,Sea of Okhotsk,Other regions,107,4,1,0.0287
+Santa Cruz Islands,Santa Cruz Islands,Other regions,105,1,0,0.0281
+Palau,Palau,Other regions,104,2,0,0.0279
+Trinidad and Tobago,Trinidad and Tobago,Other regions,102,1,0,0.0273
+west of the Galapagos Islands,west of the Galapagos Islands,Other regions,101,0,0,0.0271
+Oklahoma,Oklahoma,Other regions,99,0,0,0.0265
+Tristan da Cunha,Tristan da Cunha,Other regions,97,0,0,0.026
+Eritrea,Eritrea,Other regions,97,0,0,0.026
+Martinique,Martinique,Other regions,96,1,1,0.0257
+off the coast of Ecuador,off the coast of Ecuador,Other regions,95,2,0,0.0255
+Vietnam,Vietnam,Other regions,93,0,0,0.0249
+Uganda,Uganda,Other regions,85,0,0,0.0228
+Greenland,Greenland,Other regions,80,0,0,0.0214
+Malawi,Malawi,Other regions,80,1,0,0.0214
+Mozambique,Mozambique,Other regions,79,0,0,0.0212
+South Atlantic Ocean,South Atlantic Ocean,Other regions,79,2,0,0.0212
+Bangladesh,Bangladesh,Other regions,78,0,0,0.0209
+Dominica,Dominica,Other regions,78,0,0,0.0209
+south of Australia,south of Australia,Other regions,77,2,1,0.0206
+Azores-Cape St. Vincent Ridge,Azores-Cape St. Vincent Ridge,Other regions,76,0,0,0.0204
+Idaho,Idaho,Other regions,75,1,0,0.0201
+Bosnia and Herzegovina,Bosnia and Herzegovina,Other regions,75,0,0,0.0201
+France,France,Other regions,74,0,0,0.0198
+Zambia,Zambia,Other regions,73,0,0,0.0196
+Barbados,Barbados,Other regions,71,2,0,0.019
+Georgia,Georgia,Other regions,70,1,0,0.0188
+Philippine Islands,Philippine Islands,Other regions,64,2,0,0.0171
+Central Turkey,Central Turkey,Other regions,64,0,0,0.0171
+east of Severnaya Zemlya,east of Severnaya Zemlya,Other regions,61,0,0,0.0163
+D'Entrecasteaux Islands,D'Entrecasteaux Islands,Other regions,61,2,0,0.0163
+Sudan,Sudan,Other regions,60,0,0,0.0161
+north of Macquarie Island,north of Macquarie Island,Other regions,60,2,0,0.0161
+Egypt,Egypt,Other regions,60,0,0,0.0161
+south of the Mariana Islands,south of the Mariana Islands,Other regions,58,1,0,0.0155
+Oman,Oman,Other regions,53,0,0,0.0142
+Thailand,Thailand,Other regions,53,1,0,0.0142
+Texas,Texas,Other regions,53,0,0,0.0142
+Laos,Laos,Other regions,52,2,0,0.0139
+Southern Tibetan Plateau,Southern Tibetan Plateau,Other regions,52,0,0,0.0139
+southern Iran,southern Iran,Other regions,51,0,0,0.0137
+Chile-Argentina border,Chile-Argentina border,Other regions,50,0,0,0.0134
+off the west coast of the South Island of New Zealand,off the west coast of the South Island of New Zealand,Other regions,49,0,0,0.0131
+Rwanda,Rwanda,Other regions,49,0,0,0.0131
+Xizang-Qinghai border,Xizang-Qinghai border,Other regions,49,0,0,0.0131
+North Macedonia,North Macedonia,Other regions,47,0,0,0.0126
+Montenegro,Montenegro,Other regions,47,0,0,0.0126
+north of Franz Josef Land,north of Franz Josef Land,Other regions,47,0,0,0.0126
+Jamaica,Jamaica,Other regions,46,2,1,0.0123
+near the coast of Nicaragua,near the coast of Nicaragua,Other regions,46,1,0,0.0123
+Bulgaria,Bulgaria,Other regions,45,0,0,0.0121
+Celebes Sea,Celebes Sea,Other regions,43,0,0,0.0115
+Syria,Syria,Other regions,43,0,0,0.0115
+Malaysia,Malaysia,Other regions,43,2,1,0.0115
+Bhutan,Bhutan,Other regions,42,1,0,0.0113
+Tunisia,Tunisia,Other regions,41,0,0,0.011
+Arctic Ocean,Arctic Ocean,Other regions,40,0,0,0.0107
+Madagascar,Madagascar,Other regions,40,0,0,0.0107
+South Pacific Ocean,South Pacific Ocean,Other regions,40,1,0,0.0107
+eastern Turkey,eastern Turkey,Other regions,40,0,0,0.0107
+New Mexico,New Mexico,Other regions,39,0,0,0.0105
+Falkland Islands,Falkland Islands,Other regions,39,1,1,0.0105
+Libya,Libya,Other regions,38,0,0,0.0102
+South Island of New Zealand,South Island of New Zealand,Other regions,37,0,0,0.0099
+Malta,Malta,Other regions,36,0,0,0.0096
+Chile-Bolivia border,Chile-Bolivia border,Other regions,36,0,0,0.0096
+North Island of New Zealand,North Island of New Zealand,Other regions,36,0,0,0.0096
+American Samoa,American Samoa,Other regions,33,1,0,0.0088
+south of Alaska,south of Alaska,Other regions,33,0,0,0.0088
+Laptev Sea,Laptev Sea,Other regions,33,0,0,0.0088
+Montana,Montana,Other regions,32,0,0,0.0086
+Samoa Islands,Samoa Islands,Other regions,32,0,0,0.0086
+Afghanistan-Tajikistan-Pakistan,Afghanistan-Tajikistan-Pakistan,Other regions,31,1,0,0.0083
+Armenia,Armenia,Other regions,30,0,0,0.008
+Antarctica,Antarctica,Other regions,30,0,0,0.008
+Utah,Utah,Other regions,29,0,0,0.0078
+Svalbard,Svalbard,Other regions,29,0,0,0.0078
+Norway,Norway,Other regions,28,0,0,0.0075
+northern Colombia,northern Colombia,Other regions,28,0,0,0.0075
+east central Pacific Ocean,east central Pacific Ocean,Other regions,27,0,0,0.0072
+Afghanistan-Tajikistan border,Afghanistan-Tajikistan border,Other regions,27,0,0,0.0072
+Leeward Islands,Leeward Islands,Other regions,27,0,0,0.0072
+Saint Kitts and Nevis,Saint Kitts and Nevis,Other regions,26,0,0,0.007
+southern Pacific Ocean,southern Pacific Ocean,Other regions,25,0,0,0.0067
+Grenada,Grenada,Other regions,25,0,0,0.0067
+Alaska Peninsula,Alaska Peninsula,Other regions,25,0,0,0.0067
+Mauritania,Mauritania,Other regions,25,0,0,0.0067
+Serbia,Serbia,Other regions,24,0,0,0.0064
+Sea of Japan,Sea of Japan,Other regions,24,0,0,0.0064
+Gulf of America,Gulf of America,Other regions,23,0,0,0.0062
+North Pacific Ocean,North Pacific Ocean,Other regions,23,1,0,0.0062
+Washington,Washington,Other regions,23,0,0,0.0062
+Kosovo,Kosovo,Other regions,23,0,0,0.0062
+Wyoming,Wyoming,Other regions,23,0,0,0.0062
+Saint Eustatius and Saba,Saint Eustatius and Saba,Other regions,23,0,0,0.0062
+Burundi,Burundi,Other regions,23,0,0,0.0062
+central Peru,central Peru,Other regions,22,0,0,0.0059
+near the north coast of Greenland,near the north coast of Greenland,Other regions,22,0,0,0.0059
+Flores Sea,Flores Sea,Other regions,22,1,1,0.0059
+Namibia,Namibia,Other regions,22,0,0,0.0059
+Colorado,Colorado,Other regions,22,0,0,0.0059
+near the coast of Guatemala,near the coast of Guatemala,Other regions,22,0,0,0.0059
+Western Turkey,Western Turkey,Other regions,22,0,0,0.0059
+Austria,Austria,Other regions,21,0,0,0.0056
+Switzerland,Switzerland,Other regions,21,0,0,0.0056
+southern Peru,southern Peru,Other regions,21,0,0,0.0056
+near the coast of central Peru,near the coast of central Peru,Other regions,21,0,0,0.0056
+southwestern Atlantic Ocean,southwestern Atlantic Ocean,Other regions,20,0,0,0.0054
+northwest of Australia,northwest of Australia,Other regions,20,0,0,0.0054
+Gulf of Alaska,Gulf of Alaska,Other regions,20,0,0,0.0054
+Davis Strait,Davis Strait,Other regions,20,0,0,0.0054
+eastern Greenland,eastern Greenland,Other regions,20,0,0,0.0054
+Bering Sea,Bering Sea,Other regions,19,2,0,0.0051
+Ukraine,Ukraine,Other regions,19,0,0,0.0051
+South Korea,South Korea,Other regions,19,0,0,0.0051
+Iran-Iraq border,Iran-Iraq border,Other regions,18,0,0,0.0048
+south of the Aleutian Islands,south of the Aleutian Islands,Other regions,18,0,0,0.0048
+Germany,Germany,Other regions,18,0,0,0.0048
+west of Vancouver Island,west of Vancouver Island,Other regions,18,0,0,0.0048
+United Kingdom,United Kingdom,Other regions,17,0,0,0.0046
+Xinjiang-Xizang border,Xinjiang-Xizang border,Other regions,17,0,0,0.0046
+near the coast of Ecuador,near the coast of Ecuador,Other regions,17,0,0,0.0046
+Southern Alaska,Southern Alaska,Other regions,16,0,0,0.0043
+Kenya,Kenya,Other regions,16,0,0,0.0043
+Near the coast of southern Peru,Near the coast of southern Peru,Other regions,16,0,0,0.0043
+Slovenia,Slovenia,Other regions,16,0,0,0.0043
+Bay of Bengal,Bay of Bengal,Other regions,16,0,0,0.0043
+Jan Mayen Island,Jan Mayen Island,Other regions,16,0,0,0.0043
+Socotra,Socotra,Other regions,16,0,0,0.0043
+North Korea,North Korea,Other regions,16,0,0,0.0043
+Tajikistan-Xinjiang border,Tajikistan-Xinjiang border,Other regions,16,0,0,0.0043
+Eastern Xizang,Eastern Xizang,Other regions,16,0,0,0.0043
+Angola,Angola,Other regions,16,0,0,0.0043
+Saint Lucia,Saint Lucia,Other regions,16,0,0,0.0043
+Central Alaska,Central Alaska,Other regions,16,0,0,0.0043
+Crozet Islands,Crozet Islands,Other regions,15,0,0,0.004
+Mozambique Channel,Mozambique Channel,Other regions,15,0,0,0.004
+Botswana,Botswana,Other regions,15,1,0,0.004
+western Iran,western Iran,Other regions,15,0,0,0.004
+AK,AK,Other regions,15,0,0,0.004
+Comoros,Comoros,Other regions,15,0,0,0.004
+Baffin Bay,Baffin Bay,Other regions,15,1,0,0.004
+southeast central Pacific Ocean,southeast central Pacific Ocean,Other regions,14,0,0,0.0038
+Beaufort Sea,Beaufort Sea,Other regions,14,0,0,0.0038
+southern Greece,southern Greece,Other regions,14,0,0,0.0038
+Mona Passage,Mona Passage,Other regions,14,0,0,0.0038
+Bismarck Sea,Bismarck Sea,Other regions,14,0,0,0.0038
+Peru-Ecuador border,Peru-Ecuador border,Other regions,14,0,0,0.0038
+Gulf of Aden,Gulf of Aden,Other regions,14,0,0,0.0038
+Western Australia,Western Australia,Other regions,14,0,0,0.0038
+Lebanon,Lebanon,Other regions,14,0,0,0.0038
+French Southern Territories,French Southern Territories,Other regions,14,0,0,0.0038
+near the coast of Venezuela,near the coast of Venezuela,Other regions,13,0,0,0.0035
+Gulf of California,Gulf of California,Other regions,13,1,0,0.0035
+Israel,Israel,Other regions,13,0,0,0.0035
+South of the Mariana Islands,South of the Mariana Islands,Other regions,13,0,0,0.0035
+Guyana,Guyana,Other regions,13,0,0,0.0035
+Kuwait,Kuwait,Other regions,12,0,0,0.0032
+Hungary,Hungary,Other regions,12,0,0,0.0032
+Gabon,Gabon,Other regions,12,0,0,0.0032
+Kansas,Kansas,Other regions,12,0,0,0.0032
+northern Algeria,northern Algeria,Other regions,11,0,0,0.0029
+Near the coast of Guatemala,Near the coast of Guatemala,Other regions,11,0,0,0.0029
+Kyrgyzstan-Tajikistan-Xinjiang border,Kyrgyzstan-Tajikistan-Xinjiang border,Other regions,11,0,0,0.0029
+northeast of Taiwan,northeast of Taiwan,Other regions,10,0,0,0.0027
+Strait of Gibraltar,Strait of Gibraltar,Other regions,10,0,0,0.0027
+East of the Volcano Islands,East of the Volcano Islands,Other regions,10,0,0,0.0027
+northern Alaska,northern Alaska,Other regions,10,0,0,0.0027
+French Polynesia,French Polynesia,Other regions,10,0,0,0.0027
+Arafura Sea,Arafura Sea,Other regions,10,0,0,0.0027
+Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,Other regions,9,0,0,0.0024
+South Sudan,South Sudan,Other regions,9,0,0,0.0024
+southwest of the Galapagos Islands,southwest of the Galapagos Islands,Other regions,9,0,0,0.0024
+northern Peru,northern Peru,Other regions,9,0,0,0.0024
+Guinea,Guinea,Other regions,9,0,0,0.0024
+Czechia,Czechia,Other regions,9,0,0,0.0024
+Virgin Islands,Virgin Islands,Other regions,8,0,0,0.0021
+Turkey-Syria border,Turkey-Syria border,Other regions,8,0,0,0.0021
+off the coast of northern Peru,off the coast of northern Peru,Other regions,8,0,0,0.0021
+off the east coast of the South Island of New Zealand,off the east coast of the South Island of New Zealand,Other regions,8,0,0,0.0021
+Mexico-Guatemala border,Mexico-Guatemala border,Other regions,8,0,0,0.0021
+north of Honduras,north of Honduras,Other regions,8,0,0,0.0021
+Jordan,Jordan,Other regions,8,0,0,0.0021
+eastern Mediterranean Sea,eastern Mediterranean Sea,Other regions,8,0,0,0.0021
+United Arab Emirates,United Arab Emirates,Other regions,8,0,0,0.0021
+near the coast of northern Peru,near the coast of northern Peru,Other regions,8,1,0,0.0021
+East Timor,East Timor,Other regions,8,0,0,0.0021
+Myanmar-India border,Myanmar-India border,Other regions,8,0,0,0.0021
+Aegean Sea,Aegean Sea,Other regions,7,0,0,0.0019
+Ionian Sea,Ionian Sea,Other regions,7,0,0,0.0019
+Central Peru,Central Peru,Other regions,7,0,0,0.0019
+Broken Ridge,Broken Ridge,Other regions,7,0,0,0.0019
+Peru-Bolivia border,Peru-Bolivia border,Other regions,7,0,0,0.0019
+Kiribati,Kiribati,Other regions,7,0,0,0.0019
+Arizona,Arizona,Other regions,7,0,0,0.0019
+central Mediterranean Sea,central Mediterranean Sea,Other regions,7,0,0,0.0019
+Arkansas,Arkansas,Other regions,7,0,0,0.0019
+Kyrgyzstan-Tajikistan border,Kyrgyzstan-Tajikistan border,Other regions,7,0,0,0.0019
+Kazakhstan-Xinjiang border,Kazakhstan-Xinjiang border,Other regions,6,0,0,0.0016
+Cabo Verde,Cabo Verde,Other regions,6,0,0,0.0016
+Bermuda,Bermuda,Other regions,6,0,0,0.0016
+Sweden,Sweden,Other regions,6,0,0,0.0016
+Virginia,Virginia,Other regions,6,0,0,0.0016
+central Italy,central Italy,Other regions,6,0,0,0.0016
+southeast of the Galapagos Islands,southeast of the Galapagos Islands,Other regions,6,0,0,0.0016
+Alaska Earthquake,Alaska Earthquake,Other regions,6,6,6,0.0016
+off the coast of Mexico,off the coast of Mexico,Other regions,6,0,0,0.0016
+Southern Peru,Southern Peru,Other regions,6,0,0,0.0016
+Maldives,Maldives,Other regions,6,0,0,0.0016
+Caspian Sea,Caspian Sea,Other regions,6,0,0,0.0016
+Panama-Costa Rica border,Panama-Costa Rica border,Other regions,6,0,0,0.0016
+western Greenland,western Greenland,Other regions,6,0,0,0.0016
+Pitcairn Islands,Pitcairn Islands,Other regions,5,0,0,0.0013
+off the south coast of Australia,off the south coast of Australia,Other regions,5,0,0,0.0013
+Labrador Sea,Labrador Sea,Other regions,5,0,0,0.0013
+southeast of Australia,southeast of Australia,Other regions,5,0,0,0.0013
+Timor Sea,Timor Sea,Other regions,5,0,0,0.0013
+Arabian Sea,Arabian Sea,Other regions,5,0,0,0.0013
+off the coast of Costa Rica,off the coast of Costa Rica,Other regions,5,0,0,0.0013
+Northwestern Iran,Northwestern Iran,Other regions,5,0,0,0.0013
+Louisiana,Louisiana,Other regions,5,0,0,0.0013
+central Iran,central Iran,Other regions,5,0,0,0.0013
+east of the Philippine Islands,east of the Philippine Islands,Other regions,5,1,0,0.0013
+Bali Sea,Bali Sea,Other regions,5,0,0,0.0013
+Hawaiian Islands,Hawaiian Islands,Other regions,5,0,0,0.0013
+Montserrat,Montserrat,Other regions,5,0,0,0.0013
+off the coast of Washington,off the coast of Washington,Other regions,5,0,0,0.0013
+Turkey-Iran border,Turkey-Iran border,Other regions,4,0,0,0.0011
+Kyrgyzstan-Xinjiang border,Kyrgyzstan-Xinjiang border,Other regions,4,0,0,0.0011
+Qatar,Qatar,Other regions,4,0,0,0.0011
+Palestinian Territory,Palestinian Territory,Other regions,4,0,0,0.0011
+northwestern Kashmir,northwestern Kashmir,Other regions,4,0,0,0.0011
+Southeastern Alaska,Southeastern Alaska,Other regions,4,0,0,0.0011
+near the north coast of Colombia,near the north coast of Colombia,Other regions,4,0,0,0.0011
+southwest of Australia,southwest of Australia,Other regions,4,0,0,0.0011
+Western Mongolia,Western Mongolia,Other regions,4,0,0,0.0011
+Lesotho,Lesotho,Other regions,4,0,0,0.0011
+south of Tasmania,south of Tasmania,Other regions,4,0,0,0.0011
+Saint Pierre and Miquelon,Saint Pierre and Miquelon,Other regions,4,0,0,0.0011
+California Earthquake,California Earthquake,Other regions,4,3,1,0.0011
+Southern Iran,Southern Iran,Other regions,4,0,0,0.0011
+off the coast of Northern California,off the coast of Northern California,Other regions,4,0,0,0.0011
+Japan Earthquake,Japan Earthquake,Other regions,4,4,3,0.0011
+northern Italy,northern Italy,Other regions,4,0,0,0.0011
+north of New Zealand,north of New Zealand,Other regions,4,0,0,0.0011
+south of Timor,south of Timor,Other regions,4,0,0,0.0011
+off the east coast of the United States,off the east coast of the United States,Other regions,4,0,0,0.0011
+southeast of Taiwan,southeast of Taiwan,Other regions,4,0,0,0.0011
+eastern Sea of Japan,eastern Sea of Japan,Other regions,4,0,0,0.0011
+Illinois,Illinois,Other regions,4,0,0,0.0011
+Kashmir-Xinjiang border,Kashmir-Xinjiang border,Other regions,4,0,0,0.0011
+near the west coast of Colombia,near the west coast of Colombia,Other regions,3,0,0,0.0008
+South China Sea,South China Sea,Other regions,3,0,0,0.0008
+southern Italy,southern Italy,Other regions,3,0,0,0.0008
+Equatorial Guinea,Equatorial Guinea,Other regions,3,0,0,0.0008
+Tennessee,Tennessee,Other regions,3,0,0,0.0008
+south of New Zealand,south of New Zealand,Other regions,3,0,0,0.0008
+Central African Republic,Central African Republic,Other regions,3,0,0,0.0008
+French Guiana,French Guiana,Other regions,3,0,0,0.0008
+Albania-Macedonia border,Albania-Macedonia border,Other regions,3,0,0,0.0008
+Off the coast of Oregon,Off the coast of Oregon,Other regions,3,0,0,0.0008
+Adriatic Sea,Adriatic Sea,Other regions,3,0,0,0.0008
+northwest of New Zealand,northwest of New Zealand,Other regions,3,0,0,0.0008
+near the coast of Libya,near the coast of Libya,Other regions,3,0,0,0.0008
+East of the Mariana Islands,East of the Mariana Islands,Other regions,3,0,0,0.0008
+Greece-Albania border,Greece-Albania border,Other regions,3,0,0,0.0008
+Mongolia-China border,Mongolia-China border,Other regions,3,0,0,0.0008
+near the coast of central Chile,near the coast of central Chile,Other regions,3,0,0,0.0008
+east of Australia,east of Australia,Other regions,3,0,0,0.0008
+India-Bangladesh border,India-Bangladesh border,Other regions,3,0,0,0.0008
+Honduras-Guatemala border,Honduras-Guatemala border,Other regions,3,0,0,0.0008
+Marshall Islands,Marshall Islands,Other regions,3,0,0,0.0008
+Burma,Burma,Other regions,3,0,0,0.0008
+South Georgia Rise,South Georgia Rise,Other regions,3,0,0,0.0008
+Nebraska,Nebraska,Other regions,3,0,0,0.0008
+Uzbekistan-Kyrgyzstan border,Uzbekistan-Kyrgyzstan border,Other regions,3,0,0,0.0008
+Bahamas,Bahamas,Other regions,3,0,0,0.0008
+Tibetan Plateau,Tibetan Plateau,Other regions,3,0,0,0.0008
+Colombia-Ecuador border,Colombia-Ecuador border,Other regions,3,0,0,0.0008
+Netherlands,Netherlands,Other regions,3,0,0,0.0008
+Northern Peru,Northern Peru,Other regions,3,0,0,0.0008
+Near the coast of western Turkey,Near the coast of western Turkey,Other regions,3,0,0,0.0008
+western Texas,western Texas,Other regions,3,0,0,0.0008
+near the south coast of Myanmar,near the south coast of Myanmar,Other regions,3,0,0,0.0008
+Laccadive Sea,Laccadive Sea,Other regions,3,0,0,0.0008
+Timor,Timor,Other regions,3,0,0,0.0008
+western Xizang-India border,western Xizang-India border,Other regions,3,0,0,0.0008
+West of the Mariana Islands,West of the Mariana Islands,Other regions,3,0,0,0.0008
+Red Sea,Red Sea,Other regions,3,0,0,0.0008
+NV,NV,Other regions,3,0,0,0.0008
+Myanmar-China border,Myanmar-China border,Other regions,3,0,0,0.0008
+Near the coast of Azerbaijan,Near the coast of Azerbaijan,Other regions,3,0,0,0.0008
+Juan Fernandez Islands,Juan Fernandez Islands,Other regions,3,0,0,0.0008
+Eritrea-Ethiopia border,Eritrea-Ethiopia border,Other regions,2,0,0,0.0005
+Russia-Mongolia border,Russia-Mongolia border,Other regions,2,0,0,0.0005
+Republic of the Congo,Republic of the Congo,Other regions,2,0,0,0.0005
+Missouri,Missouri,Other regions,2,0,0,0.0005
+off the west coast of the North Island of New Zealand,off the west coast of the North Island of New Zealand,Other regions,2,0,0,0.0005
+Northern Iran,Northern Iran,Other regions,2,0,0,0.0005
+Kahramanmaras earthquake sequence,Kahramanmaras earthquake sequence,Other regions,2,2,2,0.0005
+off the coast of Southeastern Alaska,off the coast of Southeastern Alaska,Other regions,2,0,0,0.0005
+Panama-Colombia border,Panama-Colombia border,Other regions,2,0,0,0.0005
+Northeastern Iran,Northeastern Iran,Other regions,2,0,0,0.0005
+Russia-Georgia border,Russia-Georgia border,Other regions,2,0,0,0.0005
+Georgia-Turkey border,Georgia-Turkey border,Other regions,2,0,0,0.0005
+Western Iran,Western Iran,Other regions,2,0,0,0.0005
+off the coast of South Africa,off the coast of South Africa,Other regions,2,0,0,0.0005
+Philippine Sea,Philippine Sea,Other regions,2,0,0,0.0005
+Kentucky,Kentucky,Other regions,2,0,0,0.0005
+South Dakota,South Dakota,Other regions,2,0,0,0.0005
+western Uzbekistan,western Uzbekistan,Other regions,2,0,0,0.0005
+southern Kerguelen Plateau,southern Kerguelen Plateau,Other regions,2,0,0,0.0005
+off the coast of Pakistan,off the coast of Pakistan,Other regions,2,0,0,0.0005
+Reunion,Reunion,Other regions,2,0,0,0.0005
+Chad,Chad,Other regions,2,0,0,0.0005
+Savu Sea,Savu Sea,Other regions,2,0,0,0.0005
+Mexico Earthquake,Mexico Earthquake,Other regions,2,2,2,0.0005
+Central Afghanistan,Central Afghanistan,Other regions,2,0,0,0.0005
+Ridgecrest Earthquake Sequence,Ridgecrest Earthquake Sequence,Other regions,2,2,1,0.0005
+East of the Izu Islands,East of the Izu Islands,Other regions,2,0,0,0.0005
+Congo-Uganda,Congo-Uganda,Other regions,2,0,0,0.0005
+Russia Earthquake,Russia Earthquake,Other regions,2,2,2,0.0005
+Kashmir-India border,Kashmir-India border,Other regions,2,0,0,0.0005
+Ohio,Ohio,Other regions,2,0,0,0.0005
+California-Nevada border,California-Nevada border,Other regions,2,0,0,0.0005
+Windward Islands,Windward Islands,Other regions,2,0,0,0.0005
+Kazakhstan-Uzbekistan border,Kazakhstan-Uzbekistan border,Other regions,2,0,0,0.0005
+Sri Lanka,Sri Lanka,Other regions,2,0,0,0.0005
+west of the Mariana Islands,west of the Mariana Islands,Other regions,2,0,0,0.0005
+Slovakia,Slovakia,Other regions,2,0,0,0.0005
+South Australia,South Australia,Other regions,2,0,0,0.0005
+Tyrrhenian Sea,Tyrrhenian Sea,Other regions,2,0,0,0.0005
+Tuvalu,Tuvalu,Other regions,2,0,0,0.0005
+west of Australia,west of Australia,Other regions,2,0,0,0.0005
+near the coast of Northern California,near the coast of Northern California,Other regions,2,0,0,0.0005
+off the coast of central Peru,off the coast of central Peru,Other regions,2,0,0,0.0005
+South Carolina,South Carolina,Other regions,2,0,0,0.0005
+central Mongolia,central Mongolia,Other regions,2,0,0,0.0005
+Alabama,Alabama,Other regions,2,0,0,0.0005
+Lomonosov Ridge,Lomonosov Ridge,Other regions,2,0,0,0.0005
+north of the New Siberian Islands,north of the New Siberian Islands,Other regions,1,0,0,0.0003
+Ligurian Sea,Ligurian Sea,Other regions,1,0,0,0.0003
+Indiana,Indiana,Other regions,1,0,0,0.0003
+Rwanda - Burundi,Rwanda - Burundi,Other regions,1,0,0,0.0003
+south of the Chatham Islands,south of the Chatham Islands,Other regions,1,0,0,0.0003
+Peru-Brazil border,Peru-Brazil border,Other regions,1,0,0,0.0003
+Near the coast of Oman,Near the coast of Oman,Other regions,1,0,0,0.0003
+2007 Kuril Islands Earthquake,2007 Kuril Islands Earthquake,Other regions,1,1,1,0.0003
+2004 Tasman Sea Earthquake,2004 Tasman Sea Earthquake,Other regions,1,1,1,0.0003
+2025 Drake Passage Earthquake,2025 Drake Passage Earthquake,Other regions,1,1,1,0.0003
+Iran-Pakistan border,Iran-Pakistan border,Other regions,1,0,0,0.0003
+2000 New Ireland Earthquake,2000 New Ireland Earthquake,Other regions,1,1,1,0.0003
+New Jersey Earthquake,New Jersey Earthquake,Other regions,1,0,0,0.0003
+Eastern Kazakhstan,Eastern Kazakhstan,Other regions,1,0,0,0.0003
+Kashmir-Xizang border,Kashmir-Xizang border,Other regions,1,0,0,0.0003
+Gulf of Thailand,Gulf of Thailand,Other regions,1,0,0,0.0003
+2007 Solomon Islands Earthquake,2007 Solomon Islands Earthquake,Other regions,1,1,1,0.0003
+Kahramanmaras Earthquake Sequence,Kahramanmaras Earthquake Sequence,Other regions,1,0,0,0.0003
+Maryland,Maryland,Other regions,1,0,0,0.0003
+Cameroon,Cameroon,Other regions,1,0,0,0.0003
+2012 Wharton Basin Aftershock,2012 Wharton Basin Aftershock,Other regions,1,1,1,0.0003
+eastern Russia-northeastern China border,eastern Russia-northeastern China border,Other regions,1,0,0,0.0003
+2013 Sea of Okhotsk Earthquake,2013 Sea of Okhotsk Earthquake,Other regions,1,1,1,0.0003
+North of the Virgin Islands,North of the Virgin Islands,Other regions,1,0,0,0.0003
+Eastern Iran,Eastern Iran,Other regions,1,0,0,0.0003
+North Carolina,North Carolina,Other regions,1,0,0,0.0003
+2025 Southern Drake Passage Earthquake,2025 Southern Drake Passage Earthquake,Other regions,1,1,1,0.0003
+off the coast of California,off the coast of California,Other regions,1,0,0,0.0003
+2006 Kuril Islands Earthquake,2006 Kuril Islands Earthquake,Other regions,1,1,1,0.0003
+Maldive Islands,Maldive Islands,Other regions,1,0,0,0.0003
+2003 Tokachi-Oki Earthquake,2003 Tokachi-Oki Earthquake,Other regions,1,1,1,0.0003
+East of Tanzania,East of Tanzania,Other regions,1,0,0,0.0003
+Java Sea,Java Sea,Other regions,1,1,0,0.0003
+Florida,Florida,Other regions,1,0,0,0.0003
+Denmark,Denmark,Other regions,1,0,0,0.0003
+Tokelau,Tokelau,Other regions,1,0,0,0.0003
+Macedonia,Macedonia,Other regions,1,0,0,0.0003
+2006 Tonga Earthquake,2006 Tonga Earthquake,Other regions,1,1,1,0.0003
+Trinidad,Trinidad,Other regions,1,0,0,0.0003
+Uzbekistan-Tajikistan border,Uzbekistan-Tajikistan border,Other regions,1,0,0,0.0003
+2004 Sumatra - Andaman Islands Earthquake,2004 Sumatra - Andaman Islands Earthquake,Other regions,1,1,1,0.0003
+21 km NNE of Ta,21 km NNE of Ta,Other regions,1,0,0,0.0003
+Kerguelen Islands,Kerguelen Islands,Other regions,1,0,0,0.0003
+Sao Tome and Principe,Sao Tome and Principe,Other regions,1,0,0,0.0003
+Afghanistan-Pakistan border,Afghanistan-Pakistan border,Other regions,1,0,0,0.0003
+Near the coast of Syria,Near the coast of Syria,Other regions,1,0,0,0.0003
+Turkmenistan-Iran border,Turkmenistan-Iran border,Other regions,1,0,0,0.0003
+Russia-Kazakhstan-Xinjiang border,Russia-Kazakhstan-Xinjiang border,Other regions,1,0,0,0.0003
+2009 Samoa Earthquake,2009 Samoa Earthquake,Other regions,1,1,1,0.0003
+Louisiana Earthquake,Louisiana Earthquake,Other regions,1,0,0,0.0003
+OR,OR,Other regions,1,0,0,0.0003
+Delaware,Delaware,Other regions,1,0,0,0.0003
+2025 Hubbard Glacier Earthquake,2025 Hubbard Glacier Earthquake,Other regions,1,1,1,0.0003
+Belgium,Belgium,Other regions,1,0,0,0.0003
+West of the Queen Charlotte Islands,West of the Queen Charlotte Islands,Other regions,1,0,0,0.0003
+Taiwan Earthquake,Taiwan Earthquake,Other regions,1,1,0,0.0003
+Texas Earthquake,Texas Earthquake,Other regions,1,0,0,0.0003
+Maine,Maine,Other regions,1,0,0,0.0003
+Xizang-Nepal border,Xizang-Nepal border,Other regions,1,0,0,0.0003
+Ross Sea,Ross Sea,Other regions,1,0,0,0.0003
+Michigan,Michigan,Other regions,1,0,0,0.0003
+NV Earthquake,NV Earthquake,Other regions,1,1,0,0.0003
+Nepal-India border,Nepal-India border,Other regions,1,0,0,0.0003
+Unknown,Unknown,Other regions,1,0,0,0.0003
+Lake Almanor Earthquake,Lake Almanor Earthquake,Other regions,1,0,0,0.0003
+Near the coast of southeastern Iran,Near the coast of southeastern Iran,Other regions,1,0,0,0.0003
+Pyrenees,Pyrenees,Other regions,1,0,0,0.0003
+Chile Earthquake,Chile Earthquake,Other regions,1,1,1,0.0003
+northwest of Madagascar,northwest of Madagascar,Other regions,1,0,0,0.0003
+OK,OK,Other regions,1,0,0,0.0003
+Ghana,Ghana,Other regions,1,0,0,0.0003
+Turkey-Iraq border,Turkey-Iraq border,Other regions,1,0,0,0.0003
+2021 South Sandwich Islands Earthquake,2021 South Sandwich Islands Earthquake,Other regions,1,1,1,0.0003
+Eswatini,Eswatini,Other regions,1,0,0,0.0003
+Washington Earthquake,Washington Earthquake,Other regions,1,1,0,0.0003
+Nigeria,Nigeria,Other regions,1,0,0,0.0003
+2018 Fiji Earthquake,2018 Fiji Earthquake,Other regions,1,1,1,0.0003
+Bay of Campeche,Bay of Campeche,Other regions,1,0,0,0.0003
+Benin,Benin,Other regions,1,0,0,0.0003
+north of Panama,north of Panama,Other regions,1,0,0,0.0003
+Nevada Earthquake,Nevada Earthquake,Other regions,1,0,0,0.0003
+Georgia-Armenia border,Georgia-Armenia border,Other regions,1,0,0,0.0003
+southeastern China,southeastern China,Other regions,1,0,0,0.0003
+WA,WA,Other regions,1,0,0,0.0003
+Dead Sea,Dead Sea,Other regions,1,0,0,0.0003
+East of the Bonin Islands,East of the Bonin Islands,Other regions,1,0,0,0.0003
+Southeastern Iran,Southeastern Iran,Other regions,1,0,0,0.0003
+east Siberian Sea,east Siberian Sea,Other regions,1,0,0,0.0003
+New York,New York,Other regions,1,0,0,0.0003
+2025 Southern Tibetan Plateau Earthquake,2025 Southern Tibetan Plateau Earthquake,Other regions,1,1,1,0.0003
+southwestern Kashmir,southwestern Kashmir,Other regions,1,0,0,0.0003
+western Mediterranean Sea,western Mediterranean Sea,Other regions,1,0,0,0.0003
+Colombia-Venezuela border,Colombia-Venezuela border,Other regions,1,0,0,0.0003
+Sierra Leone,Sierra Leone,Other regions,1,0,0,0.0003
+central Kazakhstan,central Kazakhstan,Other regions,1,0,0,0.0003
+Dem. Republic of the Congo-Tanzania,Dem. Republic of the Congo-Tanzania,Other regions,1,0,0,0.0003
+Burma (Myanmar) Earthquake,Burma (Myanmar) Earthquake,Other regions,1,1,1,0.0003
+Western Caribbean Sea,Western Caribbean Sea,Other regions,1,0,0,0.0003
+Senegal,Senegal,Other regions,1,0,0,0.0003
+Niger,Niger,Other regions,1,0,0,0.0003
+2012 Wharton Basin Earthquake,2012 Wharton Basin Earthquake,Other regions,1,1,1,0.0003
+southwestern Pakistan,southwestern Pakistan,Other regions,1,0,0,0.0003
+Myanmar-Thailand border,Myanmar-Thailand border,Other regions,1,0,0,0.0003
+2013 Santa Cruz Islands Earthquake,2013 Santa Cruz Islands Earthquake,Other regions,1,1,1,0.0003
+Cape Verde,Cape Verde,Other regions,1,0,0,0.0003
+Off the coast of southern Peru,Off the coast of southern Peru,Other regions,1,0,0,0.0003
+eastern Kashmir,eastern Kashmir,Other regions,1,0,0,0.0003
+Cook Islands,Cook Islands,Other regions,1,0,0,0.0003
+Ireland,Ireland,Other regions,1,0,0,0.0003
+Persian Gulf,Persian Gulf,Other regions,1,0,0,0.0003
+Serbia-Bulgaria-Macedonia border,Serbia-Bulgaria-Macedonia border,Other regions,1,0,0,0.0003
+New Zealand Earthquake,New Zealand Earthquake,Other regions,1,1,1,0.0003
+Chelyabinsk meteor,Chelyabinsk meteor,Other regions,1,0,0,0.0003

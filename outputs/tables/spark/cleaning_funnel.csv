@@ -1,0 +1,8 @@
+step,rows_remaining,rows_removed,pct_of_raw
+raw,373194,0,100.0
+critical_fields,373194,0,100.0
+same_period,373194,0,100.0
+earthquake_type,373194,0,100.0
+magnitude_floor,373193,1,99.9997
+coordinate_bounds,373193,0,99.9997
+deduplicate,373193,0,99.9997

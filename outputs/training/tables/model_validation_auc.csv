@@ -1,0 +1,6 @@
+model,param,value,validation_auc
+Logistic regression,regParam,0.0,0.53958266195721
+Logistic regression,regParam,0.01,0.5394947787672085
+Logistic regression,regParam,0.1,0.5391390713893581
+Random forest,maxDepth,4.0,0.6692953564411794
+Random forest,maxDepth,6.0,0.7029447887330691

@@ -1,0 +1,27 @@
+field,value
+source,USGS FDSN event catalog (earthquakes)
+source_url,https://earthquake.usgs.gov/fdsnws/event/1/query
+access_terms,USGS public data; no access restrictions
+retrieval_date,2026-11-21
+unit_of_observation,one earthquake event
+coverage,"global, earthquake type, M >= 4.0, 2000-01-01 to 2026-11-21"
+api_filters,starttime=2000-01-01; endtime=retrieval; minmagnitude=4.0; eventtype=earthquake; orderby=time-asc; limit=20000; monthly pagination
+cleaning_rules,critical fields; same period; earthquake type; magnitude floor; coordinate bounds; completeness-aware deduplication
+region_definition,"final comma-separated component of the USGS place field, with documented aliases"
+region_aliases,8 variants merged; 13 additional variants quantified
+top_n_regions,15
+magnitude_bands,M4.0-4.9; M5.0-5.9; M6.0-6.9; M7.0+
+random_seed,42
+raw_rows,"373,194"
+raw_file_mb,63.38
+raw_sha256,f2116e2d52b3967ec9c12e5b8b171317b1fe37e070f5807d3938568d9bcb2684
+cleaned_rows,"373,193"
+rows_dropped,1
+spark_version,4.3.0
+python_version,3.14.6
+pandas_version,3.0.3
+numpy_version,2.4.6
+matplotlib_version,3.11.0
+output_format,Parquet
+notebook,Project_20243120018_20243120027.ipynb
+run_timestamp_utc,2026-11-29T07:18:02Z

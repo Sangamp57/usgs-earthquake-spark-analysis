@@ -1,0 +1,16 @@
+question,chart,why,figure
+How do total counts compare by region?,Stacked horizontal bar,Compares totals and shows band composition.,fig1_region_band_counts.png
+What is the magnitude mix within each region?,Annotated heat map,Row-normalised shares are comparable across regions.,fig2_region_band_shares.png
+How have counts changed over time?,Stacked annual bars,Shows annual totals and composition.,fig3_annual_counts_by_band.png
+Is the M5+ share changing?,Line chart,Best for a continuous trend.,fig4_annual_trend.png
+What is the magnitude distribution?,Histogram,Shows the heavy right tail.,fig5_magnitude_histogram.png
+How do region size and mix relate?,Bubble chart,Adds M6+ count through bubble size.,fig6_region_bubble.png
+Where are the epicentres?,Hexbin map,Reduces overplotting of 373k points.,fig12_epicenter_map.png
+Which regions contribute most M6+?,Bar chart,Makes rare events visible.,fig13_m6plus_contribution.png
+How much data was removed?,Funnel,Makes every filter visible.,fig14_cleaning_funnel.png
+How is the global magnitude mix divided?,Donut chart,Shows the share of each band in one compact view.,fig15_magnitude_donut.png
+How does band composition change over time?,Streamgraph,Shows change and total composition with strong visual impact.,fig16_streamgraph_annual_bands.png
+How do regions and bands nest?,Treemap,Shows hierarchical composition with area proportional to counts.,fig17_treemap_region_band.png
+How does depth relate to magnitude?,Colored scatter,Adds a third variable through color.,fig18_depth_vs_magnitude.png
+How did regional totals change year by year?,Animated bar race,Shows ranking changes over time.,fig19_region_race.gif
+How do regional size and M5+ share move over time?,Animated bubble chart,Adds time and a fourth variable through bubble size.,fig20_region_bubble_race.gif

@@ -1,0 +1,5 @@
+split,period,rows,m6plus
+train,2000-2015,206352,2542
+validation,2016-2019,56623,536
+test,2020-2026,110218,926
+final_train,2000-2019,262975,3078

@@ -1,0 +1,14 @@
+check,spark_value,reference_value,difference,status,note
+Region totals vs cleaned rows,373193.0,373193.0,0.0,PASS,
+Band counts vs cleaned rows,373193.0,373193.0,0.0,PASS,
+Unique event IDs,373193.0,373193.0,0.0,PASS,
+Invalid coordinates,0.0,0.0,0.0,PASS,
+Events before 2000-01-01,0.0,0.0,0.0,PASS,
+Future events,0.0,0.0,0.0,PASS,
+updated < time,0.0,0.0,0.0,PASS,
+"Duplicate (id, event_time)",0.0,0.0,0.0,PASS,
+Unknown region retained,1.0,1.0,0.0,PASS,Missing place is retained as Unknown.
+Region x band vs pandas,0.0,0.0,0.0,PASS,Compared 16 regions.
+CSV recount: cleaned rows,373193.0,373193.0,0.0,PASS,
+CSV recount: Indonesia M4.0-4.9,38584.0,38584.0,0.0,PASS,
+CSV recount: M6.0+,4004.0,4004.0,0.0,PASS,

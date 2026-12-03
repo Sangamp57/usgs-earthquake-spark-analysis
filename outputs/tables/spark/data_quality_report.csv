@@ -1,0 +1,39 @@
+check,value,status,note
+Raw rows,"373,194",INFO,Downloaded CSV
+Raw columns,22,INFO,USGS FDSN schema
+Raw file size (MB),63.38,INFO,Before cleaning
+Raw SHA-256,f2116e2d52b3967ec9c12e5b8b171317b1fe37e070f5807d3938568d9bcb2684,INFO,Input identity
+Cleaned rows,"373,193",INFO,After filters
+Rows dropped,1,INFO,Revised M3.38 event
+Missing time,0,PASS,No missing timestamps
+Missing magnitude,0,PASS,No missing magnitudes
+Missing place,1,WARN,Retained as Unknown
+Retained missing-place events,1,INFO,"Retained, not dropped"
+Missing depth,0,PASS,No missing depths
+Missing latitude,0,PASS,No missing latitudes
+Missing longitude,0,PASS,No missing longitudes
+Invalid numeric casts,0,PASS,No invalid numeric text
+Invalid timestamp parses,0,PASS,No invalid timestamps
+Duplicate raw event IDs,0,PASS,No raw duplicates
+Duplicate cleaned event IDs,0,PASS,No cleaned duplicates
+"Duplicate (id, event_time)",0,PASS,Composite key unique
+Latitude range,-84.4932 to 87.3860,PASS,"Within [-90, 90]"
+Longitude range,-179.9997 to 180.0000,PASS,"Within [-180, 180]"
+Depth range (km),-3.29 to 735.80,INFO,Negative depth is valid above sea level
+Negative depth,50,WARN,Retained; above-sea-level events
+Depth below -1 km,14,WARN,Retained; small negative depths
+Depth above 700 km,6,INFO,Deep subduction events
+Magnitude range,4.00 to 9.10,INFO,M >= 4.0 after cleaning
+Future dates,0,PASS,No future events
+updated < time,0,PASS,Revision order consistent
+Event types,"earthquake: 373,194",INFO,Earthquake only
+Distinct magnitude types,23,WARN,Heterogeneous definitions
+Unknown region,1,WARN,Retained as Unknown
+Top-15 coverage (%),63.72,INFO,Share of cleaned events
+Other regions events,"135,392",WARN,Pooled; heterogeneous
+Other regions share (%),36.28,WARN,Pooling hides regional detail
+Other regions M6+ events,"1,376",INFO,Pooled rare events
+Other regions share of M6+ (%),34.37,INFO,Pooled rare-event contribution
+Global M6+ events,"4,004",INFO,M6.0-6.9 plus M7.0+
+Global M6+ share (%),1.0729,INFO,Rare-event base rate
+Processed output size (MB),20.76,INFO,Parquet or CSV
