@@ -1,4 +1,4 @@
-# USGS Earthquake Analysis with Apache Spark
+﻿# USGS Earthquake Analysis with Apache Spark
 
 This repository contains the code and main outputs for our Big Data Analytics final project. The project looks at how earthquake counts differ by magnitude band across reporting regions in the USGS earthquake catalog.
 
@@ -21,16 +21,16 @@ The raw CSV and the analysis-ready Spark CSV are included here. The Parquet file
 
 ## What is in the repository
 
-- `Project_Group 02_20243120018_20243120027.ipynb` — executed notebook with code, explanations and figures
-- `Project_Group 02_20243120018_20243120027.py` — exported Python source
-- `analysis_group2.py` — independent pandas cross-check for the Spark results
-- `data/raw/earthquakes_2000_to_present.csv` — source extract used for the run
-- `data/processed/earthquakes_analysis_ready_spark.csv` — cleaned event table
-- `outputs/figures/spark/` — 20 project figures, including the two animated GIFs
-- `outputs/tables/spark/` — descriptive tables, validation checks and metadata
-- `outputs/training/tables/` — model comparison, threshold and clustering tables
-- `outputs/training/predictions/` — a small random-forest test prediction sample
-- `requirements.txt` — Python packages used for the run
+- `Project_20243120018_20243120027.ipynb` â€” executed notebook with code, explanations and figures
+- `Project_20243120018_20243120027.py` â€” exported Python source
+- `analysis_group2.py` â€” independent pandas cross-check for the Spark results
+- `data/raw/earthquakes_2000_to_present.csv` â€” source extract used for the run
+- `data/processed/earthquakes_analysis_ready_spark.csv` â€” cleaned event table
+- `outputs/figures/spark/` â€” 20 project figures, including the two animated GIFs
+- `outputs/tables/spark/` â€” descriptive tables, validation checks and metadata
+- `outputs/training/tables/` â€” model comparison, threshold and clustering tables
+- `outputs/training/predictions/` â€” a small random-forest test prediction sample
+- `requirements.txt` â€” Python packages used for the run
 
 The written report and presentation are separate submission files and are not part of this repository.
 
@@ -54,7 +54,7 @@ The random forest is the stronger of the two classifiers, but the PR-AUC is stil
    pip install -r requirements.txt
    ```
 3. Start Jupyter from this repository folder.
-4. Open `Project_Group 02_20243120018_20243120027.ipynb`.
+4. Open `Project_20243120018_20243120027.ipynb`.
 5. Run `Kernel > Restart & Run All`.
 
 The notebook writes its outputs to `outputs/figures/spark`, `outputs/tables/spark` and `outputs/training`. Parquet writing and model saving need `HADOOP_HOME` with a compatible `winutils.exe` on Windows. If that is not available, the notebook falls back to CSV for the processed table and skips model persistence.
@@ -71,7 +71,8 @@ The notebook writes its outputs to `outputs/figures/spark`, `outputs/tables/spar
 
 Group 02, Yunnan University
 
-- PAUDEL SANGAM — 20243120018
-- ISLAM MD JIARUL — 20243120027
+- PAUDEL SANGAM â€” 20243120018
+- ISLAM MD JIARUL â€” 20243120027
 
 Course: Big Data Analytics & Application, Autumn 2026
+
